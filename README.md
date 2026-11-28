@@ -1,5 +1,10 @@
 # Both of Us – For Couples
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="both-of-us-logo-dark.svg">
+  <img src="both-of-us-logo.svg" alt="Both of Us" width="420">
+</picture>
+
 Daily prompts for couples: answer, guess your partner's answer, and see where you match. Free on the App Store.
 
 ## Contact us
